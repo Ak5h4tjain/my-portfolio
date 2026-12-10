@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Akshat Jain
 
-### Full Stack Developer · UI/UX Enthusiast · Open Source Contributor
+### CS Engineering Undergraduate · Full-Stack & AI Developer · Data Science Enthusiast
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Live-brightgreen?style=for-the-badge)](https://Ak5h4tjain.github.io/my-portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/akshat-jain-648a24283)
@@ -27,18 +27,14 @@
 - [Sections](#-sections)
 - [Getting Started](#-getting-started)
 - [Folder Structure](#-folder-structure)
-- [Screenshots](#-screenshots)
 - [Resume](#-resume)
 - [Contact](#-contact)
-- [License](#-license)
 
 ---
 
 ## 🙋 About
 
-This is my **personal portfolio website** built from scratch using pure HTML, CSS, and JavaScript — no frameworks, no bloat. It showcases who I am, the projects I've built, my technical skills, and how to get in touch with me.
-
-I built this to have a professional online presence and as a project in itself to demonstrate my frontend development skills.
+This is my **personal portfolio website** built with HTML, CSS, JavaScript, and **Three.js** — featuring a 3D animated WebGL wireframe/particle background, scroll-reveal animations, **11 GitHub repositories** (with 6 flagship AI/ML, Quantum, and Full-Stack projects), and **13 verified certifications** across Tutedude, JPMorganChase × Forage, NPTEL (IIT Madras & IIT Kharagpur), IBM, Deloitte, TCS, and Google Developer Group.
 
 ---
 
@@ -50,13 +46,11 @@ I built this to have a professional online presence and as a project in itself t
 
 ## ✨ Features
 
-- ⚡ Blazing fast — pure HTML/CSS/JS, zero dependencies
-- 📱 Fully responsive — works on mobile, tablet, and desktop
-- 🌙 Dark / Light mode toggle
-- 🎨 Smooth animations and transitions
-- 📬 Working contact form
-- 🔝 Smooth scroll navigation
-- ♿ Accessible and SEO-friendly
+- 🌌 Interactive Three.js 3D wireframe & starfield background with mouse/scroll parallax
+- 🎯 Custom dual-element glowing cursor and smooth scroll-reveal animations
+- 💼 Showcases 6 flagship 2026 projects (Quantum Oracle Forensics, DharaSanjeevani SIH26240, Kissa, Ghera, VitalSync, Shop Record & AI Messenger) + 4 foundational 2025 projects
+- 📜 13 verified certifications with direct Credly / Forage / CertX verification links
+- 📱 Responsive layout for desktop and mobile viewports
 
 ---
 
@@ -65,8 +59,9 @@ I built this to have a professional online presence and as a project in itself t
 | Technology | Purpose |
 |------------|---------|
 | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) | Page structure & semantics |
-| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) | Styling, animations, responsive layout |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | Interactivity & dynamic content |
+| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) | Glassmorphism, animations, responsive grid |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | Three.js 3D scene, cursor & scroll observer |
+| ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white) | 3D orbital geometry & particle field |
 | ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-181717?style=flat&logo=github&logoColor=white) | Hosting & deployment |
 
 ---
@@ -75,31 +70,22 @@ I built this to have a professional online presence and as a project in itself t
 
 | Section | Description |
 |---------|-------------|
-| 🏠 **Hero** | Introduction with name, title, and CTA buttons |
-| 👤 **About** | Short bio, background, and what drives me |
-| 🛠️ **Skills** | Tech stack with visual skill indicators |
-| 💼 **Projects** | Showcased work with links to live demos & GitHub |
-| 📜 **Experience** | Work history / internships / freelance |
-| 📞 **Contact** | Contact form + social links |
+| 🏠 **Hero** | Introduction, role, stats (13 certs, 11 repos, 8 skill domains), and CTAs |
+| 🛠️ **Skills** | 8 skill domains with animated progress bars |
+| 💼 **Projects** | GitHub profile card, 6 flagship 2026 projects, and 4 foundational 2025 projects |
+| 📜 **Certifications** | 13 verified certifications ordered chronologically with verification links |
+| 🎓 **Education** | B.Tech Computer Engineering at SVIIT, SVVV Indore (2024–2028) & Class XII |
+| 📞 **Contact** | Email, LinkedIn, GitHub, and Resume PDF link |
 
 ---
 
 ## 🏁 Getting Started
 
-### Run Locally
-
 ```bash
-# 1. Clone the repository
 git clone https://github.com/Ak5h4tjain/my-portfolio.git
-
-# 2. Navigate into the folder
 cd my-portfolio
-
-# 3. Open in browser
-open index.html
+# Open index.html in any modern browser or serve locally
 ```
-
-> No installations or build steps needed. Just open `index.html` in any browser!
 
 ---
 
@@ -107,31 +93,14 @@ open index.html
 
 ```
 my-portfolio/
-│
-├── index.html        # Main HTML file
-├── styles.css        # All styles and responsive design
-├── script.js         # JavaScript for interactivity
-│
-├── assets/           # (Optional) Images, icons, resume
+├── index.html
+├── styles.css
+├── script.js
+├── assets/
 │   ├── images/
-│   └── resume.pdf
-│
-└── README.md         # You are here!
+│   └── Akshat_Jain_Resume.pdf
+└── README.md
 ```
-
----
-
-## 📸 Screenshots
-
-<div align="center">
-
-| Desktop View | Mobile View |
-|:---:|:---:|
-| ![Desktop](https://github.com/Ak5h4tjain/my-portfolio/blob/main/assets%2Fimages%2FScreenshot%202026-05-23%20233227.jpg) | ![Mobile](https://github.com/Ak5h4tjain/my-portfolio/blob/main/assets%2Fimages%2FWhatsApp%20Image%202026-05-23%20at%2011.51.05%20PM.jpeg) |
-
-</div>
-
-> 💡 **Tip:** Replace the placeholder images above with real screenshots of your portfolio!
 
 ---
 
@@ -142,29 +111,9 @@ my-portfolio/
 
 ## 📬 Contact
 
-Have a project in mind or want to collaborate?
-
 | Platform | Link |
 |----------|------|
 | 🌐 Portfolio | [Ak5h4tjain.github.io/my-portfolio](https://Ak5h4tjain.github.io/my-portfolio) |
 | 💼 LinkedIn | [linkedin.com/in/akshat-jain-648a24283](https://linkedin.com/in/akshat-jain-648a24283) |
 | 📧 Email | akshatkumarjain111198120@gmail.com |
 | 🐙 GitHub | [github.com/Ak5h4tjain](https://github.com/Ak5h4tjain) |
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-Feel free to use this as inspiration for your own portfolio — just give credit! ⭐
-
----
-
-<div align="center">
-
-### ⭐ If you like this project, please consider giving it a star!
-
-Made with ❤️ by Akshat Jain(https://github.com/Ak5h4tjain)
-
-</div>
